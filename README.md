@@ -1,4 +1,4 @@
-# EDA---NYC-Taxi-Trip-Duration-Prediction
+# EDA - NYC-Taxi-Trip-Duration-Prediction
 
 **Introduction:**
 
